@@ -23,7 +23,7 @@ To compile under a Windows 64 bit installation, do the following steps:
    - `libtool` (2.4.7-1)
    - `patch` (2.7.6-17)
 4. Run the bat file `C:\cygwin64\Cygwin.bat` and type `mkdir Developer` and the `cd Developer`.
-5. type `git clone git@github.com:pharo-project/pharo-vm.git` to clone the vm repo.
+5. type `git clone https://github.com/pharo-project/pharo-vm.git` to clone the vm repo.
 6. type `cmake -S pharo-vm/ -B pharo-vm-build -DPHARO_DEPENDENCIES_PREFER_DOWNLOAD_BINARIES=TRUE`.
 7. type `cmake --build pharo-vm-build/ --target install`, if all succeed you will have the executable in `pharo-vm-build\build\dist\`.
 
