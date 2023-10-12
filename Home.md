@@ -26,4 +26,6 @@ To compile under a Windows 64 bit installation, do the following steps:
 5. type `git clone https://github.com/pharo-project/pharo-vm.git` to clone the vm repo.
 6. type `cmake -S pharo-vm/ -B pharo-vm-build -DPHARO_DEPENDENCIES_PREFER_DOWNLOAD_BINARIES=TRUE`.
 7. type `cmake --build pharo-vm-build/ --target install`, if all succeed you will have the executable in `pharo-vm-build\build\dist\`.
-
+8. type `mkdir -p images/120` and then `cd images/120`.
+9. type `curl https://get.pharo.org/64/120 | bash` to download just a fresh image.
+10. open the executable `Pharo.exe` and point to the newly downloaded image, that should open a clean Pharo environment.
